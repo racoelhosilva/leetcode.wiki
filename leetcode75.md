@@ -122,10 +122,12 @@
 
 ## Binary Search
 
-[Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Binary%20Search/Easy/0374-GuessNumberHigherOrLower.py)
-[Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Binary%20Search/Medium/2300-SuccessfulPairsOfSpellsAndPotions.py)
-[Find Peak Element](https://leetcode.com/problems/find-peak-element/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Binary%20Search/Medium/0162-FindPeakElement.py)
-[Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Binary%20Search/Medium/0875-KokoEatingBananas.py)
+| Problem                                                                                                         | Solution                                                                                                                       |
+| --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/)                     | [github](https://github.com/racoelhosilva/leetcode/blob/main/Binary%20Search/Easy/0374-GuessNumberHigherOrLower.py)            |
+| [Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Binary%20Search/Medium/2300-SuccessfulPairsOfSpellsAndPotions.py) |
+| [Find Peak Element](https://leetcode.com/problems/find-peak-element/)                                           | [github](https://github.com/racoelhosilva/leetcode/blob/main/Binary%20Search/Medium/0162-FindPeakElement.py)                   |
+| [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)                                       | [github](https://github.com/racoelhosilva/leetcode/blob/main/Binary%20Search/Medium/0875-KokoEatingBananas.py)                 |
 
 ## Backtracking
 

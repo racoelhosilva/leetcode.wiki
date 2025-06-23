@@ -34,8 +34,8 @@
 
 | Problem                                                                               | Solution                                                                                                       |
 | ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Prefix%20Sum/Easy/1732-FindTheHighestAltitude.py) |
-| [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/)                   | [github](https://github.com/racoelhosilva/leetcode/blob/main/Prefix%20Sum/Easy/0724-FindPivotIndex.py)         |
+| [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Prefix%20Sum/Easy/1732-FindTheHighestAltitude.py) / [leetcode](https://leetcode.com/problems/find-the-highest-altitude/solutions/6876862/iterative-approach-by-racoelhosilva-d3h8/) |
+| [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/)                   | [github](https://github.com/racoelhosilva/leetcode/blob/main/Prefix%20Sum/Easy/0724-FindPivotIndex.py) / [leetcode](https://leetcode.com/problems/find-pivot-index/solutions/6876868/prefix-and-suffix-sum-arrays-prefix-and-d1r3a/)         |
 
 ## Hash Map / Set
 

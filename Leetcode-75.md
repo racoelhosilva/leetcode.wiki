@@ -48,11 +48,11 @@
 
 ## Stack
 
-| Problem                                                                                     | Solution                                                                                                    |
-| ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Stack/Medium/2390-RemovingStarsFromAString.py) |
-| [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)                     | [github](https://github.com/racoelhosilva/leetcode/blob/main/Stack/Medium/0735-AsteroidCollision.py)        |
-| [Decode String](https://leetcode.com/problems/decode-string/)                               | [github](https://github.com/racoelhosilva/leetcode/blob/main/Stack/Medium/0394-DecodeString.py)             |
+| Problem                                                                                     | Solution                                                                                                                                                                                                                            |
+| ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Stack/Medium/2390-RemovingStarsFromAString.py) / [leetcode](https://leetcode.com/problems/removing-stars-from-a-string/solutions/6876894/stack-by-racoelhosilva-bx2b/) |
+| [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)                     | [github](https://github.com/racoelhosilva/leetcode/blob/main/Stack/Medium/0735-AsteroidCollision.py) / [leetcode](https://leetcode.com/problems/asteroid-collision/solutions/6876896/stack-by-racoelhosilva-954j/)                  |
+| [Decode String](https://leetcode.com/problems/decode-string/)                               | [github](https://github.com/racoelhosilva/leetcode/blob/main/Stack/Medium/0394-DecodeString.py) / [leetcode](https://leetcode.com/problems/decode-string/solutions/6876897/stack-by-racoelhosilva-o5an/)                            |
 
 ## Queue
 

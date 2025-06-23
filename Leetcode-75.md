@@ -14,12 +14,12 @@
 
 ## Two Pointers
 
-| Problem                                                                               | Solution                                                                                                                 |
-| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| [Move Zeroes](https://leetcode.com/problems/move-zeroes/)                             | [github](https://github.com/racoelhosilva/leetcode/blob/main/Two%20Pointers/Easy/0283-MoveZeroes.py)                     |
-| [Is Subsequence](https://leetcode.com/problems/is-subsequence/)                       | [github](https://github.com/racoelhosilva/leetcode/blob/main/Two%20Pointers/Easy/0392-IsSubsequence.py)                  |
-| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Two%20Pointers/Medium/0011-ContainerWithMostWater.py)       |
-| [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Arrays%20%26%20Hashing/Medium/1679-MaxNumberOfKSumPairs.py) |
+| Problem                                                                               | Solution                                                                                                                                                                                                                                                        |
+| ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Move Zeroes](https://leetcode.com/problems/move-zeroes/)                             | [github](https://github.com/racoelhosilva/leetcode/blob/main/Two%20Pointers/Easy/0283-MoveZeroes.py) / [leetcode](https://leetcode.com/problems/move-zeroes/solutions/6876828/two-pointer-approach-two-pass-one-pass-b-zd5g/)                                   |
+| [Is Subsequence](https://leetcode.com/problems/is-subsequence/)                       | [github](https://github.com/racoelhosilva/leetcode/blob/main/Two%20Pointers/Easy/0392-IsSubsequence.py) / [leetcode](https://leetcode.com/problems/is-subsequence/solutions/6876830/two-pointer-by-racoelhosilva-lkmx/)                                         |
+| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Two%20Pointers/Medium/0011-ContainerWithMostWater.py) / [leetcode](https://leetcode.com/problems/container-with-most-water/solutions/6876831/two-pointer-by-racoelhosilva-4s4n/)                   |
+| [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Arrays%20%26%20Hashing/Medium/1679-MaxNumberOfKSumPairs.py) / [leetcode](https://leetcode.com/problems/max-number-of-k-sum-pairs/solutions/6876835/sort-two-pointers-hash-map-by-racoelhosi-zcmu/) |
 
 ## Sliding Window
 

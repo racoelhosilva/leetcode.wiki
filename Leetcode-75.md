@@ -56,10 +56,10 @@
 
 ## Queue
 
-| Problem                                                                         | Solution                                                                                             |
-| ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Queue/Easy/0933-NumberOfRecentCalls.py) |
-| [Dota2 Senate](https://leetcode.com/problems/dota2-senate/)                     | [github](https://github.com/racoelhosilva/leetcode/blob/main/Queue/Medium/0649-Dota2Senate.py)       |
+| Problem                                                                         | Solution                                                                                                                                                                                                               |
+| ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | [github](https://github.com/racoelhosilva/leetcode/blob/main/Queue/Easy/0933-NumberOfRecentCalls.py) / [leetcode](https://leetcode.com/problems/number-of-recent-calls/solutions/6876904/queue-by-racoelhosilva-71z6/) |
+| [Dota2 Senate](https://leetcode.com/problems/dota2-senate/)                     | [github](https://github.com/racoelhosilva/leetcode/blob/main/Queue/Medium/0649-Dota2Senate.py) / [leetcode](https://leetcode.com/problems/dota2-senate/solutions/6876910/two-queues-by-racoelhosilva-2qoh/)            |
 
 ## Linked List
 
